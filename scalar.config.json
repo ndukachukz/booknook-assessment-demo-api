@@ -1,0 +1,26 @@
+{
+  "$schema": "https://registry.scalar.com/@scalar/schemas/config",
+  "scalar": "2.0.0",
+  "info": {
+    "title": "BookNook API",
+    "description": "Mock book store API documentation. Provides paginated book listings, search, cart, library, user profiles, and reviews."
+  },
+  "navigation": {
+    "routes": {
+      "/": {
+        "type": "openapi",
+        "title": "API Reference",
+        "url": "/api/openapi.json",
+        "icon": "phosphor/regular/plug",
+        "singlePage": true
+      }
+    }
+  },
+  "siteConfig": {
+    "theme": "purple",
+    "layout": {
+      "toc": true,
+      "header": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "booknook-api",
+  "type": "module",
+  "scripts": {
+    "predev": "pkill -f workerd 2>/dev/null || true",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings",
+    "docs:preview": "scalar project preview",
+    "docs:check": "scalar project check-config"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.5.0",
+    "@hono/zod-openapi": "^1.4.0",
+    "@scalar/hono-api-reference": "^0.11.9",
+    "hono": "^4.12.27",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260710.1",
+    "@scalar/cli": "^2.0.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.4.0"
+  }
+}
